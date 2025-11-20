@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <header class="max-[320px]:px-[320px]">
+        <nav class="bg-white fixed w-full z-20 top-0 start-0 border-b border-gray-200">
+            <div class="max-w-screen-xl flex items-center justify-between mx-auto p-4">
+
+                <img src="./icon.svg" alt="logo">
+
+                <div class="hidden w-full md:flex md:w-auto" id="navbar-sticky">
+                    <ul class="flex flex-col md:flex-row md:space-x-8 font-medium">
+                        <li>
+                            <a href="#" class="py-2 px-3 text-gray-600 hover:text-black">
+                                HOW WE WORK
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="py-2 px-3 text-gray-600 hover:text-black">
+                                BLOG
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="py-2 px-3 text-gray-600 hover:text-black">
+                                ACCOUNT
+                            </a>
+                        </li>
+
+                        <button
+                            class="px-5 py-[6px]  hover:text-slate-400  border border-[#2D2641] text-[#2D2641] text-[13px] tracking-[2px] font-semibold">
+                            VIEW PLANS
+                        </button>
+                    </ul>
+                </div>
+                <div class="hidden max-[320px]:block">
+                    <img src="./menu.png" alt="">
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="w-full py-[50px] px-6 md:px-12 lg:px-28 bg-[#2b2640]">
+        <section class="relative max-w-[1200px] mx-auto  rounded-md overflow-visible">
+            <div class="flex flex-col-reverse md:flex-row items-center gap-8">
+                <div class="flex-1 text-white px-6 py-10 md:py-20">
+                    <h1
+                        class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight max-[320px]:text-[30px]">
+                        Humanizing your insurance.
+                    </h1>
+
+                    <p class="mt-5 text-gray-300 max-w-md text-sm sm:text-base">
+                        Get your life insurance coverage easier and faster. We blend our expertise and
+                        technology to help you find the plan that's right for you. Ensure you and your
+                        loved ones are protected.
+                    </p>
+
+                    <button
+                        class="mt-8 inline-block px-6 py-3 border border-white text-white text-xs sm:text-sm font-semibold tracking-wider hover:text-slate-400 transition">
+                        VIEW PLANS
+                    </button>
+                </div>
+
+                <div class="flex-1 relative w-full md:w-auto">
+
+                    <img src="./img.png" alt="hero image"
+                        class=" mx-auto block w-full max-w-[520px] h-auto rounded-xl object-cover md:max-w-[540px] md:h-[650px] md:absolute md:top-[-80px] md:right-8 shadow-lg " />
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <main class="w-full bg-white px-6 md:px-[165px] pt-[450px] ">
+
+        <h2 class="text-[#2C2830] text-4xl md:text-6xl font-bold leading-tight mb-20 max-[320px]:text-[35px] ">
+            We’re different
+        </h2>
+
+        <div class="py-[50px] grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-12  max-[320px]:px-[25px]">
+
+            <div>
+                <img class="w-[86px] h-[86px] mb-6  max-[320px]:w-[90px] " src="./icon1.png" alt="">
+
+                <h5 class="mb-4 text-2xl font-semibold text-[#2C2830] leading-8">
+                    Snappy Process
+                </h5>
+
+                <p class="text-[#6E6B74] max-w-[280px] leading-6">
+                    Our application process can be completed in minutes, not hours.
+                    Don’t get stuck filling in tedious forms.
+                </p>
+            </div>
+
+            <div>
+                <img class="w-[86px] h-[86px] mb-6  max-[320px]:w-[90px]" src="./icon2.png" alt="">
+
+                <h5 class="mb-4 text-2xl font-semibold text-[#2C2830] leading-8">
+                    Affordable Prices
+                </h5>
+
+                <p class="text-[#6E6B74] max-w-[280px] leading-6">
+                    We don’t want you about high monthly costs. Our prices may
+                    be low, but we still offer the best coverage possible.
+                </p>
+            </div>
+
+            <div>
+                <img class="w-[86px] h-[86px] mb-6  max-[320px]:w-[90px]" src="./icon3.png" alt="">
+
+                <h5 class="mb-4 text-2xl font-semibold text-[#2C2830] leading-8">
+                    People First
+                </h5>
+
+                <p class="text-[#6E6B74] max-w-[280px] leading-6">
+                    Our plans aren’t full of conditions and clauses to prevent payouts.
+                    We make sure you’re covered when you need it.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="bg-[#2D2641] mt-32 py-12 px-10 md:px-16 text-white 
+               flex flex-col md:flex-row md:justify-between items-center gap-8 rounded-md">
+
+            <h2 class="text-3xl md:text-[44px] font-bold text-center md:text-left max-w-xl">
+                Find out more about how we work
+            </h2>
+
+            <button class="px-6 py-3 border border-white text-white text-sm tracking-[2px] font-semibold 
+                   hover:bg-white hover:text-black transition">
+                HOW WE WORK
+            </button>
+        </div>
+
+    </main>
+
+
+
+
+    <footer class="py-[65px] px-[150px]  bg-neutral-primary max-[320px]:px-[70px]">
+        <div class="px-[20px] gap-[200px] bg-neutral-secondary-soft md:flex md:items-center md:justify-between">
+            <img src="icon.svg" alt="">
+            <div
+                class="gap-[16px] py-[40px] flex mt-4 sm:justify-center items-center md:mt-0 space-x-2 rtl:space-x-reverse ">
+                <a href="#" class="hover:bg-slate-400 text-body hover:text-heading">
+                    <img src="./1.svg" alt="">
+                    <path fill-rule="evenodd"
+                        d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                        clip-rule="evenodd" />
+                    </svg>
+                    <span class="sr-only">Facebook page</span>
+                </a>
+                <a href="#" class="hover:bg-slate-400 text-body hover:text-heading ms-5">
+                    <img src="./2.svg" alt="">
+                    <path
+                        d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z" />
+                    </svg>
+                    <span class="sr-only">Discord community</span>
+                </a>
+                <a href="#" class="hover:bg-slate-400 text-body hover:text-heading ms-5">
+                    <img src="./3.svg" alt="">
+                    <path
+                        d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z" />
+                    </svg>
+                    <span class="sr-only">Twitter page</span>
+                </a>
+                <a href="#" class="hover:bg-slate-400 text-body hover:text-heading ms-5">
+                    <img src="./4.svg" alt="">
+                    <path fill-rule="evenodd"
+                        d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+                        clip-rule="evenodd" />
+                    </svg>
+                    <span class="sr-only">GitHub account</span>
+                </a>
+            </div>
+        </div>
+
+        <hr>
+
+
+        <div class="mx-auto w-full max-w-screen-xl">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-[30px] px-4 py-6 lg:py-8">
+                <div class="max-[320px]:mt-[40px]">
+                    <h2 class="text-[#837D88] mb-6 text-sm font-semibold text-heading uppercase">OUR COMPANY</h2>
+                    <ul class="py-[20px] text-body font-medium">
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">HOW WE WORK</a>
+                        </li>
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">WHY INSURE?</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="max-[320px]:mt-[40px]">
+                    <h2 class="text-[#837D88] mb-6 text-sm font-semibold text-heading uppercase">HELP ME</h2>
+                    <ul class="py-[20px] text-body font-medium">
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">FAQ</a>
+                        </li>
+                        <li class="mb-4 hidden max-[320px]:block">
+                            <a href="#" class="hover:text-slate-400 hover:underline">PRIVACY POLICY</a>
+                        </li>
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">TERMS OF USE</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="max-[320px]:mt-[40px]">
+                    <h2 class="text-[#837D88] mb-6 text-sm font-semibold text-heading uppercase">CONTACT</h2>
+                    <ul class="py-[20px] text-body font-medium">
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">SALES</a>
+                        </li>
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">SUPPORT</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="max-[320px]:mt-[40px]">
+                    <h2 class="text-[#837D88] mb-6 text-sm font-semibold text-heading uppercase">OTHERS</h2>
+                    <ul class="py-[20px] text-body font-medium">
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">CAREERS</a>
+                        </li>
+                        <li class="mb-4">
+                            <a href="#" class="hover:text-slate-400 hover:underline">PRESS</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+
+
+
+
+
+    <script src="./tailwind.config.js"></script>
+</body>
+
+</html>
